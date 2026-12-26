@@ -1,0 +1,101 @@
+{
+ "cutforge": 1,
+ "name": "Behind the scenes",
+ "group": "Creator",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "drive",
+ "border": "film",
+ "scenes": [
+  7,
+  4,
+  3
+ ],
+ "clips": [
+  {
+   "seconds": 0.968,
+   "filter": "f-35mm-film",
+   "motion": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-35mm-film",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-35mm-film",
+   "motion": "none",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-35mm-film",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-35mm-film",
+   "motion": "none",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-35mm-film",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.935,
+   "filter": "f-35mm-film",
+   "motion": "none",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Behind the scenes",
+   "start": 0.03,
+   "end": 1.905,
+   "color": "#ffffff",
+   "font": "Space Mono",
+   "size": 0.06,
+   "style": "box",
+   "animation": "type",
+   "y": 0.3
+  },
+  {
+   "text": "What you don’t see",
+   "start": 1.965,
+   "end": 5.776,
+   "color": "#ffffff",
+   "font": "Space Mono",
+   "size": 0.052,
+   "style": "box",
+   "animation": "type",
+   "y": 0.34
+  },
+  {
+   "text": "The final result",
+   "start": 5.836,
+   "end": 7.712,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.15,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "handheld-camera",
+   "strength": 0.7,
+   "start": 0,
+   "end": 5.806
+  }
+ ]
+}

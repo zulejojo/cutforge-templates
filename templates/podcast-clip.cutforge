@@ -1,0 +1,57 @@
+{
+ "cutforge": 1,
+ "name": "Podcast clip",
+ "group": "Creator",
+ "author": "CutForge",
+ "ratio": "1:1",
+ "music": "still",
+ "scenes": [
+  4,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 5,
+   "filter": "f-soft-matte",
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 5,
+   "filter": "f-soft-matte",
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Write the best line from the episode",
+   "start": 0.03,
+   "end": 4.97,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.085,
+   "style": "shadow",
+   "animation": "words",
+   "y": 0.28
+  },
+  {
+   "text": "Episode 01, listen now",
+   "start": 5.03,
+   "end": 9.97,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.36
+  }
+ ],
+ "effects": [
+  {
+   "effect": "vignette",
+   "strength": 0.6,
+   "start": 0,
+   "end": 10
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "cutforge": 1,
+ "name": "Back to school",
+ "group": "School",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunny",
+ "scenes": [
+  4,
+  1,
+  3
+ ],
+ "clips": [
+  {
+   "seconds": 2.308,
+   "filter": "f-fresh",
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-fresh",
+   "motion": "zoomin",
+   "transition": "push",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-fresh",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-fresh",
+   "motion": "zoomin",
+   "transition": "push",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-fresh",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-fresh",
+   "motion": "zoomin",
+   "transition": "push",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Back to school",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#ffc83d",
+   "font": "Permanent Marker",
+   "size": 0.125,
+   "style": "outline",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "New term, new goals",
+   "start": 2.338,
+   "end": 6.893,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Admission is open",
+   "start": 6.953,
+   "end": 9.201,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.14,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": []
+}

@@ -1,0 +1,92 @@
+{
+ "cutforge": 1,
+ "name": "Class memories",
+ "group": "School",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunday",
+ "border": "film",
+ "scenes": [
+  4,
+  1,
+  0
+ ],
+ "clips": [
+  {
+   "seconds": 1.429,
+   "filter": "f-faded-film",
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-faded-film",
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-faded-film",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-faded-film",
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-faded-film",
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-faded-film",
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-faded-film",
+   "motion": "zoomin",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Class of memories",
+   "start": 0.03,
+   "end": 2.827,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.105,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "We came, we read, we laughed",
+   "start": 8.601,
+   "end": 11.399,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.085,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  }
+ ],
+ "effects": [
+  {
+   "effect": "film-dust",
+   "strength": 0.5,
+   "start": 0,
+   "end": 11.429
+  }
+ ]
+}

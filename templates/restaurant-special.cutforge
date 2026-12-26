@@ -1,0 +1,105 @@
+{
+ "cutforge": 1,
+ "name": "Restaurant special",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunny",
+ "scenes": [
+  10,
+  9,
+  10
+ ],
+ "clips": [
+  {
+   "seconds": 2.308,
+   "filter": "f-cuisine",
+   "strength": 0.8,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-cuisine",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "zoom",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-cuisine",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-cuisine",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "zoom",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-cuisine",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Today’s special",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.125,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "Hot and ready",
+   "start": 2.338,
+   "end": 4.585,
+   "color": "#ffc83d",
+   "font": "Permanent Marker",
+   "size": 0.115,
+   "style": "outline",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "₦4,500 only",
+   "start": 4.645,
+   "end": 6.893,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.17,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Order now, we deliver",
+   "start": 6.953,
+   "end": 9.201,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  }
+ ],
+ "effects": [
+  {
+   "effect": "smoke",
+   "strength": 0.35,
+   "start": 0,
+   "end": 2.308
+  }
+ ]
+}

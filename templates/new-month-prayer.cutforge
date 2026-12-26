@@ -1,0 +1,80 @@
+{
+ "cutforge": 1,
+ "name": "New month prayer",
+ "group": "Faith",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "still",
+ "scenes": [
+  0,
+  5,
+  2
+ ],
+ "clips": [
+  {
+   "seconds": 3.333,
+   "filter": "f-blue-hour",
+   "strength": 0.6,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 3.333,
+   "filter": "f-blue-hour",
+   "strength": 0.6,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 3.333,
+   "filter": "f-blue-hour",
+   "strength": 0.6,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Happy new month",
+   "start": 0.03,
+   "end": 3.303,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.115,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "This month will bring you good news",
+   "start": 3.363,
+   "end": 6.637,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.09,
+   "style": "shadow",
+   "animation": "fade",
+   "y": 0.22
+  },
+  {
+   "text": "Amen",
+   "start": 6.697,
+   "end": 9.97,
+   "color": "#ffc83d",
+   "font": "Pacifico",
+   "size": 0.18,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  }
+ ],
+ "effects": [
+  {
+   "effect": "firefly",
+   "strength": 0.6,
+   "start": 0,
+   "end": 10
+  }
+ ]
+}

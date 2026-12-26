@@ -1,0 +1,125 @@
+{
+ "cutforge": 1,
+ "name": "Match day",
+ "group": "Sports",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "street",
+ "scenes": [
+  6,
+  1,
+  7
+ ],
+ "clips": [
+  {
+   "seconds": 0.857,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "whip",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "whip",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "whip",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.714,
+   "filter": "f-street-race",
+   "strength": 0.8,
+   "motion": "shake",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Match day",
+   "start": 0.03,
+   "end": 1.684,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.2,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Home vs Away",
+   "start": 1.744,
+   "end": 3.827,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.14,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Full time 2 - 1",
+   "start": 4.316,
+   "end": 5.97,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.15,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "camera-shake",
+   "strength": 0.5,
+   "start": 1.714,
+   "end": 3.857
+  },
+  {
+   "effect": "flash",
+   "strength": 0.4,
+   "start": 3.857,
+   "end": 6
+  }
+ ]
+}

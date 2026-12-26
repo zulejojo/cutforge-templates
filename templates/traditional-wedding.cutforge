@@ -1,0 +1,108 @@
+{
+ "cutforge": 1,
+ "name": "Traditional wedding",
+ "group": "Celebrate",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunday",
+ "border": "border",
+ "scenes": [
+  12,
+  4,
+  0
+ ],
+ "clips": [
+  {
+   "seconds": 2.857,
+   "filter": "f-warm-portrait",
+   "strength": 0.8,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-warm-portrait",
+   "strength": 0.8,
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-warm-portrait",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-warm-portrait",
+   "strength": 0.8,
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-warm-portrait",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Name & Name",
+   "start": 0.03,
+   "end": 2.827,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.13,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "Traditional wedding",
+   "start": 2.887,
+   "end": 5.684,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.09,
+   "style": "shadow",
+   "animation": "fade",
+   "y": 0.22
+  },
+  {
+   "text": "Saturday, 12 June",
+   "start": 5.744,
+   "end": 8.541,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.085,
+   "style": "shadow",
+   "animation": "fade",
+   "y": 0.22
+  },
+  {
+   "text": "With love",
+   "start": 11.459,
+   "end": 14.256,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.13,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  }
+ ],
+ "effects": [
+  {
+   "effect": "bokeh",
+   "strength": 0.45,
+   "start": 0,
+   "end": 14.286
+  }
+ ]
+}

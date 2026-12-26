@@ -1,0 +1,107 @@
+{
+ "cutforge": 1,
+ "name": "Barber shop",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "street",
+ "scenes": [
+  4,
+  3,
+  7
+ ],
+ "clips": [
+  {
+   "seconds": 0.857,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "none",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.429,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "none",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.714,
+   "filter": "f-bleach-bypass",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Clean cut",
+   "start": 0.03,
+   "end": 1.684,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.2,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "No long queue",
+   "start": 1.744,
+   "end": 3.399,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Walk in today",
+   "start": 3.459,
+   "end": 5.113,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.15,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "zoom-blur",
+   "strength": 0.35,
+   "start": 0.857,
+   "end": 1.714
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "cutforge": 1,
+ "name": "Thanksgiving service",
+ "group": "Faith",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunday",
+ "scenes": [
+  6,
+  4,
+  2
+ ],
+ "clips": [
+  {
+   "seconds": 2.857,
+   "filter": "f-hope",
+   "strength": 0.8,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-hope",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-hope",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-hope",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.429,
+   "filter": "f-hope",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-hope",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Thanksgiving",
+   "start": 0.03,
+   "end": 2.827,
+   "color": "#ffc83d",
+   "font": "Pacifico",
+   "size": 0.13,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "Look what the Lord has done",
+   "start": 2.887,
+   "end": 8.541,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.08,
+   "style": "shadow",
+   "animation": "words",
+   "y": 0.22
+  },
+  {
+   "text": "Come and give thanks",
+   "start": 8.601,
+   "end": 11.399,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  }
+ ],
+ "effects": [
+  {
+   "effect": "soft-glow",
+   "strength": 0.4,
+   "start": 0,
+   "end": 11.429
+  }
+ ]
+}

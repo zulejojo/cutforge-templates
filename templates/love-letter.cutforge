@@ -1,0 +1,88 @@
+{
+ "cutforge": 1,
+ "name": "Love letter",
+ "group": "Celebrate",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "still",
+ "scenes": [
+  0,
+  12,
+  5
+ ],
+ "clips": [
+  {
+   "seconds": 3.333,
+   "filter": "f-violet-dusk",
+   "strength": 0.5,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 3.333,
+   "filter": "f-violet-dusk",
+   "strength": 0.5,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 3.333,
+   "filter": "f-violet-dusk",
+   "strength": 0.5,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 3.333,
+   "filter": "f-violet-dusk",
+   "strength": 0.5,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "To my person",
+   "start": 0.03,
+   "end": 3.303,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.13,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "You make ordinary days feel special",
+   "start": 3.363,
+   "end": 9.97,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.085,
+   "style": "shadow",
+   "animation": "fade",
+   "y": 0.22
+  },
+  {
+   "text": "Forever yours",
+   "start": 10.03,
+   "end": 13.303,
+   "color": "#ff7fb0",
+   "font": "Pacifico",
+   "size": 0.13,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  }
+ ],
+ "effects": [
+  {
+   "effect": "petals",
+   "strength": 0.6,
+   "start": 0,
+   "end": 13.333
+  }
+ ]
+}

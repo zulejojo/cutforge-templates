@@ -1,0 +1,118 @@
+{
+ "cutforge": 1,
+ "name": "Gym motivation",
+ "group": "Sports",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "street",
+ "scenes": [
+  4,
+  3,
+  6
+ ],
+ "clips": [
+  {
+   "seconds": 0.857,
+   "filter": "f-noir",
+   "strength": 0.9,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-noir",
+   "strength": 0.9,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-noir",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-noir",
+   "strength": 0.9,
+   "motion": "shake",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-noir",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.714,
+   "filter": "f-noir",
+   "strength": 0.9,
+   "motion": "shake",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "No excuses",
+   "start": 0.03,
+   "end": 1.684,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.19,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Show up",
+   "start": 1.744,
+   "end": 2.541,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.2,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Every day",
+   "start": 2.601,
+   "end": 4.256,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.2,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Your name or gym",
+   "start": 4.316,
+   "end": 5.97,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  }
+ ],
+ "effects": [
+  {
+   "effect": "strobe",
+   "strength": 0.4,
+   "start": 1.714,
+   "end": 3.429
+  },
+  {
+   "effect": "film-grain",
+   "strength": 0.5,
+   "start": 0,
+   "end": 6
+  }
+ ]
+}

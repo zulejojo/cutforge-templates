@@ -1,0 +1,110 @@
+{
+ "cutforge": 1,
+ "name": "Day trip",
+ "group": "Creator",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunny",
+ "scenes": [
+  1,
+  2,
+  0
+ ],
+ "clips": [
+  {
+   "seconds": 2.308,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "left"
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "right",
+   "transition": "slide",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "left",
+   "transition": "slide",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "right",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "zoomin",
+   "transition": "slide",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-green-lake",
+   "strength": 0.6,
+   "motion": "left",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "One day in",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.1,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.14
+  },
+  {
+   "text": "Your city",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.2,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.25
+  },
+  {
+   "text": "Would you go?",
+   "start": 8.107,
+   "end": 10.355,
+   "color": "#ffffff",
+   "font": "Permanent Marker",
+   "size": 0.12,
+   "style": "outline",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "light-leak",
+   "strength": 0.4,
+   "start": 0,
+   "end": 2.308
+  }
+ ]
+}

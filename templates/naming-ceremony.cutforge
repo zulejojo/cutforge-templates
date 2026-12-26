@@ -1,0 +1,93 @@
+{
+ "cutforge": 1,
+ "name": "Naming ceremony",
+ "group": "Celebrate",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunny",
+ "background": "#f6e3c8",
+ "scenes": [
+  12,
+  11,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 2.308,
+   "filter": "f-cream",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "size": 0.84
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-cream",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "push",
+   "transitionSeconds": 0.4,
+   "size": 0.84
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-cream",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "none",
+   "size": 0.84
+  },
+  {
+   "seconds": 1.154,
+   "filter": "f-cream",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "push",
+   "transitionSeconds": 0.4,
+   "size": 0.84
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-cream",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "none",
+   "size": 0.84
+  }
+ ],
+ "texts": [
+  {
+   "text": "Welcome, little one",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#111411",
+   "font": "Pacifico",
+   "size": 0.09,
+   "style": "plain",
+   "animation": "rise",
+   "y": -0.37
+  },
+  {
+   "text": "Baby’s name",
+   "start": 2.338,
+   "end": 6.893,
+   "color": "#111411",
+   "font": "Pacifico",
+   "size": 0.12,
+   "style": "plain",
+   "animation": "rise",
+   "y": 0.37
+  },
+  {
+   "text": "We are grateful",
+   "start": 6.953,
+   "end": 9.201,
+   "color": "#111411",
+   "font": "Pacifico",
+   "size": 0.1,
+   "style": "plain",
+   "animation": "rise",
+   "y": 0.37
+  }
+ ],
+ "effects": []
+}

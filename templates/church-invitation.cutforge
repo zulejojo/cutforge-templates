@@ -1,0 +1,98 @@
+{
+ "cutforge": 1,
+ "name": "Church invitation",
+ "group": "Faith",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunday",
+ "scenes": [
+  6,
+  0,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 2.857,
+   "filter": "f-golden-glow",
+   "strength": 0.7,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-golden-glow",
+   "strength": 0.7,
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-golden-glow",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-golden-glow",
+   "strength": 0.7,
+   "motion": "zoomout",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "You are invited",
+   "start": 0.03,
+   "end": 2.827,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.12,
+   "style": "shadow",
+   "animation": "fade",
+   "y": 0.22
+  },
+  {
+   "text": "Theme: write your theme",
+   "start": 2.887,
+   "end": 5.684,
+   "color": "#ffffff",
+   "size": 0.065,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Sunday, 9:00 AM",
+   "start": 5.744,
+   "end": 8.541,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.14,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Church name, address",
+   "start": 8.601,
+   "end": 11.399,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  }
+ ],
+ "effects": [
+  {
+   "effect": "light-rays",
+   "strength": 0.5,
+   "start": 0,
+   "end": 11.429
+  }
+ ]
+}

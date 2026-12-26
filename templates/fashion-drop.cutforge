@@ -1,0 +1,122 @@
+{
+ "cutforge": 1,
+ "name": "Fashion drop",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "drive",
+ "scenes": [
+  4,
+  8,
+  3
+ ],
+ "clips": [
+  {
+   "seconds": 0.968,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "left",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "zoomin",
+   "transition": "glitch",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "left",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "zoomin",
+   "transition": "glitch",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "left",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.935,
+   "filter": "f-moody-cinema",
+   "strength": 0.5,
+   "motion": "zoomin",
+   "transition": "glitch",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "New collection",
+   "start": 0.03,
+   "end": 1.905,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.15,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Drop 01",
+   "start": 1.965,
+   "end": 3.841,
+   "color": "#ffffff",
+   "font": "Space Mono",
+   "size": 0.1,
+   "style": "glitch",
+   "animation": "shake",
+   "capitals": true,
+   "y": 0.25
+  },
+  {
+   "text": "Limited pieces",
+   "start": 3.901,
+   "end": 5.776,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Shop now",
+   "start": 5.836,
+   "end": 7.712,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.2,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "rgb-split",
+   "strength": 0.3,
+   "start": 1.935,
+   "end": 3.871
+  }
+ ]
+}

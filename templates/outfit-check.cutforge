@@ -1,0 +1,114 @@
+{
+ "cutforge": 1,
+ "name": "Outfit check",
+ "group": "Creator",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "party",
+ "scenes": [
+  4,
+  3,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 1.034,
+   "filter": "f-miami",
+   "strength": 0.7,
+   "motion": "pulse"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-miami",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-miami",
+   "strength": 0.7,
+   "motion": "pulse",
+   "transition": "spin",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-miami",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-miami",
+   "strength": 0.7,
+   "motion": "pulse",
+   "transition": "spin",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.069,
+   "filter": "f-miami",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Outfit check",
+   "start": 0.03,
+   "end": 2.039,
+   "color": "#ff7fb0",
+   "font": "Anton",
+   "size": 0.18,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Look 1",
+   "start": 2.099,
+   "end": 3.073,
+   "color": "#ffffff",
+   "font": "Space Mono",
+   "size": 0.052,
+   "style": "box",
+   "animation": "type",
+   "y": 0.34
+  },
+  {
+   "text": "Look 2",
+   "start": 3.133,
+   "end": 4.108,
+   "color": "#ffffff",
+   "font": "Space Mono",
+   "size": 0.052,
+   "style": "box",
+   "animation": "type",
+   "y": 0.34
+  },
+  {
+   "text": "Which one?",
+   "start": 5.202,
+   "end": 7.211,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.18,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "bouncy",
+   "strength": 0.5,
+   "start": 0,
+   "end": 2.069
+  }
+ ]
+}

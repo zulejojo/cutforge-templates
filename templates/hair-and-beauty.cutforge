@@ -1,0 +1,100 @@
+{
+ "cutforge": 1,
+ "name": "Hair and beauty",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "street",
+ "scenes": [
+  4,
+  12,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 0.857,
+   "filter": "f-bright-portrait",
+   "strength": 0.8,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-bright-portrait",
+   "strength": 0.8,
+   "motion": "zoomout",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-bright-portrait",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "flash",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 0.857,
+   "filter": "f-bright-portrait",
+   "strength": 0.8,
+   "motion": "zoomout",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.714,
+   "filter": "f-bright-portrait",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "flash",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Fresh look",
+   "start": 0.03,
+   "end": 1.684,
+   "color": "#ff7fb0",
+   "font": "Pacifico",
+   "size": 0.15,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  },
+  {
+   "text": "Braids, wigs, frontal",
+   "start": 1.744,
+   "end": 3.399,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Book your slot",
+   "start": 3.459,
+   "end": 5.113,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.15,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "beauty",
+   "strength": 0.6,
+   "start": 0,
+   "end": 5.143
+  },
+  {
+   "effect": "sparkle",
+   "strength": 0.4,
+   "start": 0,
+   "end": 1.714
+  }
+ ]
+}

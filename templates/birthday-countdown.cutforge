@@ -1,0 +1,137 @@
+{
+ "cutforge": 1,
+ "name": "Birthday countdown",
+ "group": "Celebrate",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "drive",
+ "scenes": [
+  11,
+  7,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 0.968,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.935,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse",
+   "transition": "none"
+  },
+  {
+   "seconds": 0.968,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.935,
+   "filter": "f-pop-colour",
+   "strength": 0.5,
+   "motion": "pulse",
+   "transition": "none"
+  }
+ ],
+ "texts": [
+  {
+   "text": "3",
+   "start": 0.03,
+   "end": 0.938,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.5,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0
+  },
+  {
+   "text": "2",
+   "start": 0.998,
+   "end": 1.905,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.5,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0
+  },
+  {
+   "text": "1",
+   "start": 1.965,
+   "end": 2.873,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.5,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0
+  },
+  {
+   "text": "It’s my birthday",
+   "start": 2.933,
+   "end": 4.809,
+   "color": "#ff7fb0",
+   "font": "Anton",
+   "size": 0.15,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Another year, more grace",
+   "start": 6.804,
+   "end": 8.68,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  }
+ ],
+ "effects": [
+  {
+   "effect": "flash",
+   "strength": 0.4,
+   "start": 0,
+   "end": 4.839
+  },
+  {
+   "effect": "sparkle",
+   "strength": 0.6,
+   "start": 2.903,
+   "end": 8.71
+  }
+ ]
+}

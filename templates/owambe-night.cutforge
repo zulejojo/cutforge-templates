@@ -1,0 +1,102 @@
+{
+ "cutforge": 1,
+ "name": "Owambe night",
+ "group": "Celebrate",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "party",
+ "scenes": [
+  7,
+  4,
+  11
+ ],
+ "clips": [
+  {
+   "seconds": 2.069,
+   "filter": "f-golden-hour",
+   "strength": 0.7,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-golden-hour",
+   "strength": 0.7,
+   "motion": "pulse",
+   "transition": "zoom",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-golden-hour",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-golden-hour",
+   "strength": 0.7,
+   "motion": "pulse",
+   "transition": "zoom",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-golden-hour",
+   "strength": 0.7,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 2.069,
+   "filter": "f-golden-hour",
+   "strength": 0.7,
+   "motion": "pulse",
+   "transition": "zoom",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Owambe",
+   "start": 0.03,
+   "end": 2.039,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.24,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Aso ebi on point",
+   "start": 3.133,
+   "end": 5.142,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Thank you for coming",
+   "start": 6.237,
+   "end": 8.246,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.1,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  }
+ ],
+ "effects": [
+  {
+   "effect": "glitter",
+   "strength": 0.5,
+   "start": 0,
+   "end": 8.276
+  }
+ ]
+}

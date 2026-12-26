@@ -1,0 +1,110 @@
+{
+ "cutforge": 1,
+ "name": "House for sale",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunny",
+ "scenes": [
+  3,
+  1,
+  3
+ ],
+ "clips": [
+  {
+   "seconds": 2.308,
+   "filter": "f-clean-bright",
+   "strength": 0.9,
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-clean-bright",
+   "strength": 0.9,
+   "motion": "left",
+   "transition": "slide",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-clean-bright",
+   "strength": 0.9,
+   "motion": "right",
+   "transition": "push",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-clean-bright",
+   "strength": 0.9,
+   "motion": "zoomin",
+   "transition": "slide",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-clean-bright",
+   "strength": 0.9,
+   "motion": "left",
+   "transition": "push",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "For sale",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.22,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "4 bedrooms",
+   "start": 2.338,
+   "end": 4.585,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Big compound",
+   "start": 4.645,
+   "end": 6.893,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Good road, steady light",
+   "start": 6.953,
+   "end": 9.201,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Call to inspect",
+   "start": 9.261,
+   "end": 11.508,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.14,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": []
+}

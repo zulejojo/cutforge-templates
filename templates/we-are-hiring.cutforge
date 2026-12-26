@@ -1,0 +1,92 @@
+{
+ "cutforge": 1,
+ "name": "We are hiring",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunny",
+ "scenes": [
+  3,
+  4,
+  3
+ ],
+ "clips": [
+  {
+   "seconds": 2.308,
+   "filter": "f-teal",
+   "strength": 0.6,
+   "motion": "none"
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-teal",
+   "strength": 0.6,
+   "motion": "zoomin",
+   "transition": "wipe",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-teal",
+   "strength": 0.6,
+   "motion": "none",
+   "transition": "wipe",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.308,
+   "filter": "f-teal",
+   "strength": 0.6,
+   "motion": "zoomin",
+   "transition": "wipe",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "We’re hiring",
+   "start": 0.03,
+   "end": 2.278,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.18,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Job title",
+   "start": 2.338,
+   "end": 4.585,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.14,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Location and pay",
+   "start": 4.645,
+   "end": 6.893,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  },
+  {
+   "text": "Send your CV today",
+   "start": 6.953,
+   "end": 9.201,
+   "color": "#ffffff",
+   "size": 0.062,
+   "style": "box",
+   "animation": "rise",
+   "y": 0.34
+  }
+ ],
+ "effects": []
+}

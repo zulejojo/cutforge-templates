@@ -1,0 +1,118 @@
+{
+ "cutforge": 1,
+ "name": "Praise break",
+ "group": "Faith",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "party",
+ "scenes": [
+  6,
+  7,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 1.034,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "pulse"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "pulse",
+   "transition": "whip",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "pulse",
+   "transition": "whip",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 1.034,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "zoomin",
+   "transition": "none"
+  },
+  {
+   "seconds": 2.069,
+   "filter": "f-vibrant",
+   "strength": 0.8,
+   "motion": "pulse",
+   "transition": "whip",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Praise",
+   "start": 0.03,
+   "end": 2.039,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.24,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Dance",
+   "start": 2.099,
+   "end": 4.108,
+   "color": "#ffffff",
+   "font": "Anton",
+   "size": 0.24,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  },
+  {
+   "text": "Give thanks",
+   "start": 6.237,
+   "end": 8.246,
+   "color": "#ffc83d",
+   "font": "Anton",
+   "size": 0.18,
+   "capitals": true,
+   "style": "shadow",
+   "animation": "pop",
+   "y": 0.24
+  }
+ ],
+ "effects": [
+  {
+   "effect": "god-rays",
+   "strength": 0.5,
+   "start": 0,
+   "end": 8.276
+  },
+  {
+   "effect": "auto-shake",
+   "strength": 0.4,
+   "start": 2.069,
+   "end": 6.207
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "cutforge": 1,
+ "name": "Customer review",
+ "group": "Business",
+ "author": "CutForge",
+ "ratio": "9:16",
+ "music": "sunday",
+ "border": "border",
+ "scenes": [
+  4,
+  9,
+  4
+ ],
+ "clips": [
+  {
+   "seconds": 2.857,
+   "filter": "f-natural",
+   "motion": "zoomin"
+  },
+  {
+   "seconds": 4.286,
+   "filter": "f-natural",
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  },
+  {
+   "seconds": 2.857,
+   "filter": "f-natural",
+   "motion": "zoomin",
+   "transition": "fade",
+   "transitionSeconds": 0.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "What our customers say",
+   "start": 0.03,
+   "end": 2.827,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.085,
+   "style": "shadow",
+   "animation": "fade",
+   "y": 0.22
+  },
+  {
+   "text": "Write the review here, in their own words",
+   "start": 2.887,
+   "end": 7.113,
+   "color": "#ffffff",
+   "font": "Playfair Display",
+   "size": 0.08,
+   "style": "shadow",
+   "animation": "words",
+   "y": 0.22
+  },
+  {
+   "text": "Customer name",
+   "start": 7.173,
+   "end": 9.97,
+   "color": "#ffffff",
+   "font": "Pacifico",
+   "size": 0.1,
+   "style": "shadow",
+   "animation": "rise",
+   "y": 0.22
+  }
+ ],
+ "effects": []
+}
