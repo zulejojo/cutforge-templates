@@ -1,0 +1,19 @@
+{
+ "cutforge": 1, "name": "Crossover 2027", "group": "New year", "author": "CutForge", "ratio": "9:16", "music": "Party steps", "scenes": [5, 6, 7],
+ "clips": [
+  { "seconds": 2.069, "filter": "Night Warm", "motion": "Zoom in" },
+  { "seconds": 1.034, "filter": "Night Warm", "motion": "Pulse", "transition": "Flash", "transitionSeconds": 0.3 },
+  { "seconds": 1.034, "filter": "Night Warm", "motion": "Pulse" },
+  { "seconds": 1.034, "filter": "Night Warm", "motion": "Pulse" },
+  { "seconds": 3.103, "filter": "Golden Glow", "strength": 0.7, "motion": "Zoom out", "transition": "Zoom", "transitionSeconds": 0.4 }
+ ],
+ "texts": [
+  { "text": "Goodbye 2026", "start": 0.03, "end": 2.04, "y": 0.24, "size": 0.13, "font": "Playfair Display", "color": "#ffffff", "style": "Shadow", "animation": "Fade" },
+  { "text": "3", "start": 2.1, "end": 3.07, "size": 0.5, "font": "Anton", "style": "Shadow", "animation": "Pop" },
+  { "text": "2", "start": 3.13, "end": 4.11, "size": 0.5, "font": "Anton", "style": "Shadow", "animation": "Pop" },
+  { "text": "1", "start": 4.17, "end": 5.14, "size": 0.5, "font": "Anton", "style": "Shadow", "animation": "Pop" },
+  { "text": "Happy new year", "start": 5.2, "end": 8.24, "y": 0.16, "size": 0.12, "font": "Pacifico", "color": "#ffffff", "style": "Shadow", "animation": "Rise" },
+  { "text": "2027", "start": 5.2, "end": 8.24, "y": 0.28, "size": 0.26, "font": "Anton", "color": "#ffc83d", "style": "Shadow", "animation": "Bounce" }
+ ],
+ "effects": [{ "effect": "Glitter", "strength": 0.6, "start": 5.17, "end": 8.27 }]
+}
